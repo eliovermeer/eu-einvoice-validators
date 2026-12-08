@@ -8,11 +8,20 @@ Zero-dependency JavaScript (ESM) validators for European EN 16931 e-invoicing fi
 - **SEPA IBAN (`BT-84`)** — Country lengths & ISO 13616 Mod-97-10 check (`BR-DE-23`)
 - **XRechnung Skonto (`BT-20`)** — Compliant `#SKONTO#TAGE=...#PROZENT=...#` builder (`BR-DE-18`)
 
-## Free Browser Tools & 60-Rule Error Dictionary
+## Full EN 16931 / Schematron / veraPDF Validation API
 
-- **11 Zero-Upload Browser Tools (Viewer, Free XML Generator, Peppol EAS, IBAN, VAT ID)**: [https://facturnorm.com/en/tools](https://facturnorm.com/en/tools)
+Need server-side deterministic checks across XSD, KoSIT / EN 16931 / XP Z12-012 / Peppol Schematron, and veraPDF ISO 19005-3 PDF/A-3b?
+
+- **Developer Hub & CI/CD Examples (curl, Node, Python, GitHub Actions)**: [https://facturnorm.com/en/developers](https://facturnorm.com/en/developers)
+- **OpenAPI 3.1 Specification (`POST /api/validate`)**: [https://facturnorm.com/openapi.json](https://facturnorm.com/openapi.json)
+
+*(Technical validation only on EU servers with zero retention — not a French PA/PDP, not a Peppol Access Point, not a GoBD archive, and not tax/legal advice.)*
+
+## Free Browser Tools & 80-Rule Error Dictionary
+
+- **13 Zero-Upload Browser Tools (Viewer, Free XML Generator, Peppol EAS, IBAN, VAT ID, XML Diff)**: [https://facturnorm.com/en/tools](https://facturnorm.com/en/tools)
 - **Official KoSIT / Schematron / veraPDF Validator**: [https://facturnorm.com/en/validate](https://facturnorm.com/en/validate)
-- **60-Code EN 16931 & BR-FR Error Dictionary**: [https://facturnorm.com/en/errors](https://facturnorm.com/en/errors)
+- **80-Code EN 16931 & BR-FR Error Dictionary**: [https://facturnorm.com/en/errors](https://facturnorm.com/en/errors)
 - **100 XML Test Fixtures**: [eliovermeer/facturnorm-en16931-test-invoices](https://github.com/eliovermeer/facturnorm-en16931-test-invoices)
 
 ## Usage
