@@ -1,0 +1,31 @@
+{
+  "name": "eu-einvoice-validators",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic validators for EU EN 16931 e-invoicing identifiers: German Leitweg-ID, French SIREN/SIRET, EU VAT IDs, SEPA IBAN Mod-97, Peppol EAS schemes, and XRechnung BR-DE-18 Skonto syntax.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "en16931",
+    "peppol",
+    "leitweg-id",
+    "iban",
+    "vat-id",
+    "siret"
+  ],
+  "author": "FacturNorm (SINOEV LTD)",
+  "license": "MIT",
+  "homepage": "https://facturnorm.com/en/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eliovermeer/facturnorm-en16931-test-invoices"
+  }
+}
