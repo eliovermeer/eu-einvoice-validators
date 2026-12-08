@@ -17,7 +17,7 @@ Need server-side deterministic checks across XSD, KoSIT / EN 16931 / XP Z12-012 
 
 *(Technical validation only on EU servers with zero retention — not a French PA/PDP, not a Peppol Access Point, not a GoBD archive, and not tax/legal advice.)*
 
-## Free Browser Tools & 80-Rule Error Dictionary
+## Free Browser Tools & 80-Code Error Dictionary
 
 - **13 Zero-Upload Browser Tools (Viewer, Free XML Generator, Peppol EAS, IBAN, VAT ID, XML Diff)**: [https://facturnorm.com/en/tools](https://facturnorm.com/en/tools)
 - **Official KoSIT / Schematron / veraPDF Validator**: [https://facturnorm.com/en/validate](https://facturnorm.com/en/validate)
@@ -40,7 +40,7 @@ console.log(validateIban("DE89 3704 0044 0532 0130 00")); // { valid: true, ... 
 console.log(formatXRechnungSkonto(14, 2)); // "#SKONTO#TAGE=14#PROZENT=2.00#"
 ```
 
-Run tests with built-in Node test runner (Node 18+):
+Run tests with the built-in Node test runner (Node 20/22 verified in GitHub Actions CI):
 
 ```bash
 node --test test.mjs
