@@ -17,11 +17,11 @@ Need server-side deterministic checks across XSD, KoSIT / EN 16931 / XP Z12-012 
 
 *(Technical validation only on EU servers with zero retention — not a French PA/PDP, not a Peppol Access Point, not a GoBD archive, and not tax/legal advice.)*
 
-## Free Browser Tools & 80-Code Error Dictionary
+## Free Browser Tools & 100-Rule Error Dictionary
 
-- **13 Zero-Upload Browser Tools (Viewer, Free XML Generator, Peppol EAS, IBAN, VAT ID, XML Diff)**: [https://facturnorm.com/en/tools](https://facturnorm.com/en/tools)
+- **15 Zero-Upload Browser Tools (Viewer, Free XML Generator, BT-Code XPath Lookup, BR-CO-15 Rounding Debugger, Peppol EAS, IBAN, VAT ID, XML Diff)**: [https://facturnorm.com/en/tools](https://facturnorm.com/en/tools)
 - **Official KoSIT / Schematron / veraPDF Validator**: [https://facturnorm.com/en/validate](https://facturnorm.com/en/validate)
-- **80-Code EN 16931 & BR-FR Error Dictionary**: [https://facturnorm.com/en/errors](https://facturnorm.com/en/errors)
+- **100-Code EN 16931 & BR-FR Error Dictionary**: [https://facturnorm.com/en/errors](https://facturnorm.com/en/errors)
 - **100 XML Test Fixtures**: [eliovermeer/facturnorm-en16931-test-invoices](https://github.com/eliovermeer/facturnorm-en16931-test-invoices)
 
 ## Usage
